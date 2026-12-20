@@ -1,0 +1,3 @@
+streamlit>=1.46
+google-genai>=1.0
+pandas>=2.0
